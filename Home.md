@@ -6,25 +6,25 @@ Waren ein-/ausgelagert werden
 Die Ware hat eine ID, Namen, Modell, Seriennummer, Standort ggf. Größe bzw. Speichergröße die automatisch in die Kategorie hinzugefügt wird.  
 Warenverfügbarkeit überprüft werden
 Jede Ware wird in eine Kategorie unterteilt z.B.
-Monitor
+:1234:  Monitor
 - Marke
 - Modell
 - Größe
-TV
+:1234: TV
 - Marke
 - Modell
 - Größe
-Spielekonsole
+:1234: Spielekonsole
 - Marke
 - Modell
-Smartphone
+:1234: Smartphone
 - Marke
 - Modell
 - Speichergröße
-Notebook
+:1234: Notebook
 - Marke
 - Modell
-Drucker
+:1234: Drucker
 - Marke
 - Modell
 Jede Ware wird mit einer Seriennummer gekennzeichnet

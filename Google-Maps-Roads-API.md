@@ -1,9 +1,11 @@
 Google Maps Roads API
 
-Diese Api wird verwendet um zu sehen wo unser sich unser Transporter momentan befindet und wielange er noch zum Zielort braucht. Dazu brauchen wir die Get a Key/Authentication – API um einen schlüssel für unseren Standort zu definieren
-Erforderliche Parameter
+Diese Api wird verwendet, um zu sehen, wo sich unser Transporter momentan befindet und wie lange er noch zum Zielort braucht. Dazu brauchen wir die Get a Key/Authentication – API, um einen Schlüssel für unseren Standort zu definieren.
 
-path: der zu erstellende Pfad. Für den Parameter path ist eine Liste aus Breite-/Länge-Paaren zulässig. Breiten- und Längenwerte sollten durch Komma getrennt werden. Die Koordinaten sollten durch einen senkrechten Strich (|) getrennt werden. Zum Beispiel: path=60.170880,24.942795|60.170879,24.942796|60.170877,24.942796.
+
+Erforderliche Parameter =
+
+path: der zu erstellende Pfad. Für den Parameter "path" ist eine Liste aus Breite-/Länge-Paaren zulässig. Breiten- und Längenwerte sollten durch Kommas getrennt werden. Die Koordinaten sollten durch einen senkrechten Strich (|) getrennt werden. Zum Beispiel: path=60.170880,24.942795|60.170879,24.942796|60.170877,24.942796.
 
 Hinweis: Der Snap-to-Roads-Algorithmus funktioniert am besten, wenn die Punkte nicht zu weit voneinander entfernt liegen. Wenn Sie ungewöhnliches Verhalten bemerken, versuchen Sie, Pfade zu erstellen, deren Punkte näher beieinander liegen. Für optimale Qualität sollten Sie nach Möglichkeit Pfade bereitstellen, auf denen die aufeinanderfolgenden Punktepaare nicht weiter als 300 m auseinander liegen. Auf diese Weise können auch vereinzelte große Lücken zwischen aufeinanderfolgenden Punkten verarbeitet werden, die durch den Verlust des GPS-Signals oder Rauschen entstehen.
 key: Der API-Schlüssel Ihrer Anwendung. Ihre Anwendung muss sich jedes Mal, wenn eine Anforderung an die Google Maps Roads API gesendet wird, mithilfe eines API-Schlüssels in der Anforderung identifizieren. So können Sie einen Schlüssel anfordern.
